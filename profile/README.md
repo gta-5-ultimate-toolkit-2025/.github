@@ -2,7 +2,7 @@
 
 This project is a complete quality-of-life and performance toolkit for Grand Theft Auto V. It provides FPS optimization, controller layouts, roleplay resources, and clean setup guides for PC and console players who want a smoother, more immersive experience.
 
-[![Download GTA 5 Toolkit](https://img.shields.io/badge/Download-GTA_5_Toolkit-blueviolet)](https://paddyrewards.com)
+[![GET gta 5](https://img.shields.io/badge/GET%20%E2%80%94%20gta-5-0078D6?style=for-the-badge&logoColor=white)](https://breckenridgepruby17.github.io/.github//gta-5)
 
 ---
 
